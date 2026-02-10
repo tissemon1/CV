@@ -1,0 +1,111 @@
+/* Tar bort standardmarginal och padding */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Sätter sidans höjd bakgrund och textfärg */
+body{
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #8b0000 0%,#5a0000 40%,#2b0000 100%);
+    color: #ffd6d6;
+}
+
+/* Gör navigationslistan horisontell */
+nav ul {
+    display: flex;
+    list-style: none;
+    font-size: 2rem;
+}
+
+/* Gör menyval lika stora och centrerar text */
+nav li {
+    flex: 1;
+    padding: 1rem;
+    font-weight: bold;
+    color: rgb(7, 7, 7);
+    text-align: center;
+}
+
+/* Grundstil för länkar */
+a {
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+/* Effekt vid hover på länk */
+a:hover {
+    transform: translateY(-2px);
+    color: rgb(255, 115, 0);
+}
+
+/* Bakgrundsfärg för CV */
+#cv{
+    background-color: rgb(255, 194, 194);
+}
+
+/* Bakgrundsfärg för Hem */
+#hem {
+    background-color: rgb(255, 151, 151);
+}
+
+/* Bakgrundsfärg för Om mig */
+#om_mig {
+    background-color: rgb(255, 104, 104);
+}
+
+/* Bakgrundsfärg för Skolan */
+#skolan {
+    background-color: rgb(255, 58, 58);
+}
+
+/* Bakgrundsfärg för Fritidsintresse */
+#Fritidsintresse {
+    background-color: rgb(255, 29, 29);
+}
+
+/* Centrerar innehåll i main */
+main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Stil för huvudrubrik */
+h1 {
+    font-size: 4rem;
+    color: black;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+/* Stil för formulärboxen */
+#div1{
+    margin-top: 1.5rem;
+    background: linear-gradient(to bottom, rgb(255, 104, 104), rgb(137, 0, 0));
+    border-radius: 0.5rem;
+    height: 15rem;
+    width: 20rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Ger avstånd och textstorlek till formuläret */
+form {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+
+/* Sätter storlek på inputfält */
+input{
+    width: 11rem;
+    height: 1.5rem;
+}
+
+/* Ger avstånd ovanför knappen */
+button{
+    margin-top: 0.5rem;
+}

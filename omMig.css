@@ -1,0 +1,137 @@
+/* Nollställer standardmarginal och padding för alla element */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Grundstil för sidan med full höjd, bakgrund och textfärg */
+body{
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #8b0000 0%,#5a0000 40%,#2b0000 100%);
+    color: #ffd6d6;
+}
+
+/* Gör navigationslistan horisontell och tar bort punkter */
+nav ul {
+    display: flex;
+    list-style: none;
+    font-size: 2rem;
+}
+
+/* Gör varje menyval lika stort och centrerar texten */
+nav li {
+    flex: 1;
+    padding: 1rem;
+    font-weight: bold;
+    color: rgb(7, 7, 7);
+    text-align: center;
+}
+
+/* Grundstil för länkar */
+a {
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    transition: color 0.3s, transform 0.3s;
+}
+
+/* Effekt när man hovrar över en länk */
+a:hover {
+    transform: translateY(-2px);
+    color: rgb(255, 115, 0);
+}
+
+/* Bakgrundsfärg för CV-knappen */
+#cv{
+    background-color: rgb(255, 194, 194);
+}
+
+/* Bakgrundsfärg för Hem-knappen */
+#hem {
+    background-color: rgb(255, 151, 151);
+}
+
+/* Bakgrundsfärg för Om mig-knappen */
+#om_mig {
+    background-color: rgb(255, 104, 104);
+}
+
+/* Bakgrundsfärg för Skolan-knappen */
+#skolan {
+    background-color: rgb(255, 58, 58);
+}
+
+/* Bakgrundsfärg för Fritidsintresse-knappen */
+#Fritidsintresse {
+    background-color: rgb(255, 29, 29);
+}
+
+/* Huvudlayout med flexbox och centrerat innehåll */
+main {
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Stil för huvudrubriker */
+h1 {
+    font-size: 4rem;
+    color: black;
+    text-align: center;
+}
+
+/* Vänster box med fast bredd och rundade hörn */
+#div1 {
+    width: 13rem;
+    margin-right: auto;
+    background-color: rgb(192, 47, 47);
+    border-radius: 4%;
+    text-align: center;
+}
+
+/* Höger box med samma stil som vänster */
+#div2 {
+    width: 13rem;
+    margin-left: auto;
+    background-color: rgb(192, 47, 47);
+    border-radius: 4%;
+    text-align: center;
+}
+
+/* Nedre container med flexlayout */
+#lowerContainer {
+    display: flex;
+    justify-content: space-around;  
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 1rem;
+}
+
+/* Bestämmer storlek och rundade hörn på bilder */
+img {
+    height: 13rem;
+    width: 12.8rem;
+    border-radius: 4%;
+}
+
+/* Extra box i nedre delen med marginal */
+#div3 {
+    background-color: rgb(192, 47, 47);
+    border-radius: 4%;
+    margin-right: auto;
+    margin-top: 3rem;
+}  
+
+/* Avstånd ovanför mail-sektionen */
+#mail{
+    margin-top: 1rem;
+}
+
+/* Stil för kontaktknappen */
+#contact{
+    background-color: rgb(153, 0, 0);
+    margin-top: 4rem;
+    width: 9rem;
+    height: 2rem;
+}

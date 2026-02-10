@@ -1,0 +1,101 @@
+/* Tar bort standardmarginal och padding och sätter boxmodell */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: Arial, sans-serif;
+}
+
+/* Sätter sidans höjd bakgrund och textfärg */
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        to bottom,
+        #8b0000 0%,
+        #5a0000 40%,
+        #2b0000 100%
+    );
+    color: #ffd6d6;
+}
+
+/* Gör navigationslistan horisontell */
+nav ul {
+    display: flex;
+    list-style: none;
+    font-size: 2rem;
+}
+
+/* Gör menyval lika stora och centrerar text */
+nav li {
+    flex: 1;
+    padding: 1rem;
+    font-weight: bold;
+    color: rgb(7, 7, 7);
+    text-align: center;
+}
+
+/* Grundstil för länkar */
+a {
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+/* Effekt när man hovrar över länk */
+a:hover {
+    transform: translateY(-2px);
+    color: rgb(255, 115, 0);
+}
+
+/* Bakgrundsfärg för CV */
+#cv{
+    background-color: rgb(255, 194, 194);
+}
+
+/* Bakgrundsfärg för Hem */
+#hem {
+    background-color: rgb(255, 151, 151);
+}
+
+/* Bakgrundsfärg för Om mig */
+#om_mig {
+    background-color: rgb(255, 104, 104);
+}
+
+/* Bakgrundsfärg för Skolan */
+#skolan {
+    background-color: rgb(255, 58, 58);
+}
+
+/* Bakgrundsfärg för Fritidsintresse */
+#fritidsintresse {
+    background-color: rgb(255, 29, 29);
+}
+
+/* Centrerar och ger luft runt main */
+main {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+/* Stil för huvudrubrik */
+h1 {
+    color: black;
+    font-size: 5.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Stil för introduktionstext */
+.intro {
+    font-size: 3rem;
+    line-height: 1.4;
+    margin-bottom: 2rem;
+}
+
+/* Stil för brödtext */
+.text {
+    font-size: 0.9rem;
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.6;
+}

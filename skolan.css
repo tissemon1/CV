@@ -1,0 +1,105 @@
+/* Tar bort standardmarginal och padding */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Grundstil för sidan med bakgrund och textfärg */
+body{
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #8b0000 0%,#5a0000 40%,#2b0000 100%);
+    color: #ffc2c2;
+}
+
+/* Gör navigationslistan horisontell utan punkter */
+nav ul {
+    display: flex;
+    list-style: none;
+    font-size: 2rem;
+}
+
+/* Gör menyval lika stora och centrerar texten */
+nav li {
+    flex: 1;
+    padding: 1rem;
+    font-weight: bold;
+    color: rgb(7, 7, 7);
+    text-align: center;
+}
+
+/* Grundstil för länkar */
+a {
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+/* Effekt när man hovrar över länkar */
+a:hover {
+    transform: translateY(-2px);
+    color: rgb(255, 115, 0);
+}
+
+/* Centrerar innehåll i main vertikalt */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Bakgrundsfärg för CV */
+#cv{
+    background-color: rgb(255, 194, 194);
+}
+
+/* Bakgrundsfärg för Hem */
+#hem {
+    background-color: rgb(255, 151, 151);
+}
+
+/* Bakgrundsfärg för Om mig */
+#om_mig {
+    background-color: rgb(255, 104, 104);
+}
+
+/* Bakgrundsfärg för Skolan */
+#skolan {
+    background-color: rgb(255, 58, 58);
+}
+
+/* Bakgrundsfärg för Fritidsintresse */
+#Fritidsintresse {
+    background-color: rgb(255, 29, 29);
+}
+
+/* Stil för huvudrubrik */
+h1 {
+    color: black;
+    text-align: center;
+    font-size: 5rem;
+    margin-top: 2rem;
+}
+
+/* Centrerar och sätter bredd på div */
+#div1 {
+    align-items: center;
+    text-align: center;
+    width: 30rem;
+    list-style-position: inside;
+}
+
+/* Lägger avstånd ovanför tabellen */
+table {
+    margin-top: 5rem;
+}
+
+/* Ger tabellen ram, färg och storlek */
+table, th, td {
+    border: 1.4px solid rgb(0, 0, 0);
+    border-collapse: collapse;
+    background-color: rgb(165, 0, 0);
+    height: 3rem;
+    width: 50rem;
+    text-align: center;
+}
